@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grid</title>
+    <style>
+      /* Mobile */
+      .container {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .container div {
+        background-color: cadetblue;
+        border: 1px solid black;
+        height: 300px;
+        padding: 24px;
+      }
+
+      /* Tablets */
+      @media (min-width: 481px) and (max-width: 768px) {
+        .container {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      /* Desktop up */
+      @media (min-width: 769px) {
+        .container {
+          grid-template-columns: 1fr 1fr 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div>Kotak 1</div>
+      <div>Kotak 2</div>
+      <div>Kotak 3</div>
+      <div>Kotak 4</div>
+      <div>Kotak 5</div>
+    </div>
+  </body>
+</html>
