@@ -3,9 +3,14 @@ import { createBrowserRouter } from "react-router";
 import { RouterProvider } from "react-router/dom";
 import "./index.css";
 import Homepage from "./pages/Homepage";
-import UseStatePage from "./pages/UseStatePage";
 import UseEffectPage from "./pages/UseEffectPage";
+import UseMemoPage from "./pages/UseMemoPage";
+import UseReducerPage from "./pages/UseReducerPage";
 import UseRefPage from "./pages/UseRefPage";
+import UseStatePage from "./pages/UseStatePage";
+import UseCallbackPage from "./pages/UseCallbackPage";
+import UseCustomHookPage from "./pages/UseCustomHookPage";
+import TodoList from "./pages/TodoList";
 
 const router = createBrowserRouter([
   {
@@ -23,6 +28,26 @@ const router = createBrowserRouter([
   {
     path: "/use-ref",
     element: <UseRefPage />,
+  },
+  {
+    path: "/use-memo",
+    element: <UseMemoPage />,
+  },
+  {
+    path: "/use-reducer",
+    element: <UseReducerPage />,
+  },
+  {
+    path: "/use-callback",
+    element: <UseCallbackPage />,
+  },
+  {
+    path: "/use-custom-hook",
+    element: <UseCustomHookPage />,
+  },
+  {
+    path: "/todo-list",
+    element: <TodoList />,
   },
 ]);
 
